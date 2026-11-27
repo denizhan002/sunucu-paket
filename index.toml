@@ -181,10 +181,6 @@ hash = "7b82bfcde20d2ac0fb158c003caf5288523272ca462f519864ee424912e4e4dd"
 metafile = true
 
 [[files]]
-file = "modlari-ekle.bat"
-hash = "c1b5a9735d7c7b18cb92456fd681e0da961f902b8d9241265e998afe8ee58706"
-
-[[files]]
 file = "resourcepacks/Brewing Guide 1.21.1 to 1.21.4.zip"
 hash = "1d60ee8ce9f55097d724574baf3b54735039a79f3c0e7fd5145eb895b4aa69e5"
 
