@@ -1,0 +1,14 @@
+name = "MenuKit"
+filename = "menukit-8.0.0+26.3.jar"
+side = "both"
+pin = true
+
+[download]
+url = "https://cdn.modrinth.com/data/3vGajyPr/versions/TFFFqGGb/menukit-8.0.0%2B26.3.jar"
+hash-format = "sha512"
+hash = "7ccf8fcbd7f000f801e047715ff9cf6f37b5223ba4fa3398b59ca24369e76b5a6288a08cfd0747de0ea581f1aef5187d0786e93e24ea764a7fbb5921cda01a4f"
+
+[update]
+[update.modrinth]
+mod-id = "3vGajyPr"
+version = "TFFFqGGb"
