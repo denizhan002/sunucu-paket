@@ -1,0 +1,225 @@
+hash-format = "sha256"
+
+[[files]]
+file = "Mods/appleskin.pw.toml"
+hash = "ff675667f4c6924a9eaebc42dc2df5306dc5e8b005e931d9d8b73cebad67d5eb"
+metafile = true
+
+[[files]]
+file = "Mods/chat-heads.pw.toml"
+hash = "c63d433459a0757fccc916fc523050ab42cb2fe85990eefc9d8ed797376abdcb"
+metafile = true
+
+[[files]]
+file = "Mods/custom-capes.pw.toml"
+hash = "f077e7c71333d9c971c751dc102c07bd8f9db2a4ca2d45356b8b325270d26a98"
+metafile = true
+
+[[files]]
+file = "Mods/dark-loading-screen.pw.toml"
+hash = "d3ba4cdc25e692082fae2e376fe469b411afef313954a4f28568be6d1aa460b4"
+metafile = true
+
+[[files]]
+file = "Mods/emotecraft.pw.toml"
+hash = "6a0b784894a89998db3e680b7cdeaf7926b3cd40f452d4cc980985e829ae4cc6"
+metafile = true
+
+[[files]]
+file = "Mods/enchantment-descriptions.pw.toml"
+hash = "892e6262419b53f51c1baf7b2c4b83840df8559c92ddddc8c6fa78859af898df"
+metafile = true
+
+[[files]]
+file = "Mods/fabric-api.pw.toml"
+hash = "d8561ff9c3bd2eeb7bb8121241f126c33725734719dcb4973bedeb97750260f8"
+metafile = true
+
+[[files]]
+file = "Mods/fabrictailor.pw.toml"
+hash = "e983ade11029941334fa42cd76ab27e94db2d336a80b9cb7a8664cc585bf8024"
+metafile = true
+
+[[files]]
+file = "Mods/ferrite-core.pw.toml"
+hash = "069d81cab53c0141459ad4d70bcf3e10f17652f24cc62d3b4a0fc2cd2b700871"
+metafile = true
+
+[[files]]
+file = "Mods/freelook.pw.toml"
+hash = "73a909550654a8863665f08c91430507430c90c1e74dfb31746c193940d411a6"
+metafile = true
+
+[[files]]
+file = "Mods/iceberg.pw.toml"
+hash = "48b9011489f9adc168df5ac842c605e4ed1854a5a5eafcbc16fc181cb818c87e"
+metafile = true
+
+[[files]]
+file = "Mods/jade.pw.toml"
+hash = "6a9c2f3995f8bf6d9b5dc0f711f22665c3c0ad488b0f4f04cf423c6f1f305ba6"
+metafile = true
+
+[[files]]
+file = "Mods/keybindery.pw.toml"
+hash = "8b8a5c3a1a89373c31cbdfe79e370b705064e1ee2831d1347c52f6793bcdfa70"
+metafile = true
+
+[[files]]
+file = "Mods/lambdynamiclights.pw.toml"
+hash = "1bcd8fa2d0c2c3390361736420236c2a5331002ae36bb5cba5a062b8708b5ee9"
+metafile = true
+
+[[files]]
+file = "Mods/leash-villager.pw.toml"
+hash = "62ff6ffc92aa62b7a7da9d51f72f7e16cddc47781e51dd82394a3bc9c8af9ceb"
+metafile = true
+
+[[files]]
+file = "Mods/litematica.pw.toml"
+hash = "5f52a5a69d6ea21c65a9df879fb9b334ed2aaf3ddb50bf13c9e2a57cc079a50d"
+metafile = true
+
+[[files]]
+file = "Mods/lithium.pw.toml"
+hash = "bae28aaf888e212a4310264a51e585aa252051fcc2467c309670c7786b923ee5"
+metafile = true
+
+[[files]]
+file = "Mods/malilib.pw.toml"
+hash = "aa19aaf146fb03f895583147e1906b950c9acc2c31a16110d3764401a65a79e1"
+metafile = true
+
+[[files]]
+file = "Mods/menukit.pw.toml"
+hash = "f0b7a7247f020b248a93e1ee5f03d9910b469d0350e673b8eed04f19a425556f"
+metafile = true
+
+[[files]]
+file = "Mods/modmenu.pw.toml"
+hash = "3feb5af047a7aabdcbae76e59f0c6603c61ef093d19c44f6d3ad76b48272a6dc"
+metafile = true
+
+[[files]]
+file = "Mods/no-resource-pack-warnings.pw.toml"
+hash = "682a716c19937ef37283af76b1add4075917ba667bc08c8f1d07db65c88707b2"
+metafile = true
+
+[[files]]
+file = "Mods/not-enough-animations.pw.toml"
+hash = "353e7e6605f04764a8fc7f18d7e1833ffd23301f23509a85482654f467fb696f"
+metafile = true
+
+[[files]]
+file = "Mods/placeholder-api.pw.toml"
+hash = "4d3d2ad41a037af6f78e2a6c2908c4098bb0b5c03ad0d2711a0c0c6df5e7a172"
+metafile = true
+
+[[files]]
+file = "Mods/player-animation-library.pw.toml"
+hash = "edcf67f591069ab1b95b375c673bce575b56869ae3ca3adccc6cfb7bf76e70ab"
+metafile = true
+
+[[files]]
+file = "Mods/prickle.pw.toml"
+hash = "cd8652d9a631bebcc542e8b41bfcfeeffd7c86a4a9344e6feac1b00b87878c8b"
+metafile = true
+
+[[files]]
+file = "Mods/reeses-sodium-options.pw.toml"
+hash = "161f4cb2ff5fb0fe58bf56d2afad29160916841689f63e63ff21c6eabef6f098"
+metafile = true
+
+[[files]]
+file = "Mods/shulkerboxtooltip.pw.toml"
+hash = "5d79a93f9dfd1fe63ebbe276056b9b7830f2480c3ffab35db5285d4b3c8a6014"
+metafile = true
+
+[[files]]
+file = "Mods/simple-voice-chat.pw.toml"
+hash = "6865b44c30baa85a87c344ac9d3e0eb0135e90b26a90a6dc28bf79a363170cf9"
+metafile = true
+
+[[files]]
+file = "Mods/slotkit.pw.toml"
+hash = "ab73b466a6d2ad86df6f500f0fb830f4a407bc882eb99545b40eada8ba972721"
+metafile = true
+
+[[files]]
+file = "Mods/sodium-extra.pw.toml"
+hash = "0b88d6e9ef3dba77e993ac99510253710c41024b887aece26967ccd921889e52"
+metafile = true
+
+[[files]]
+file = "Mods/sodium.pw.toml"
+hash = "e53b2668fbdd2a496edf4074a5d28baf2995d319209b3bc306ff7e8adb9d1072"
+metafile = true
+
+[[files]]
+file = "Mods/stendhal.pw.toml"
+hash = "014562c4de307e487def050c129192bda480f3e80dc19c3f4aa5dc16649c6438"
+metafile = true
+
+[[files]]
+file = "Mods/tcdcommons.pw.toml"
+hash = "afac87266f4867ad3ecd4032bfc34179759abaa378a04a3c8c8190949af5f8c1"
+metafile = true
+
+[[files]]
+file = "Mods/trade-cycling.pw.toml"
+hash = "e6a89097f8cf10c5ef593a961a0a5a3b4ac7cb26a7d71ae8d47e58ca31d0409a"
+metafile = true
+
+[[files]]
+file = "Mods/tweakeroo.pw.toml"
+hash = "c981452e48f756282f7f21dc5794aedbd8c6649fcad471126711a6e8982d50b8"
+metafile = true
+
+[[files]]
+file = "Mods/yacl.pw.toml"
+hash = "7b82bfcde20d2ac0fb158c003caf5288523272ca462f519864ee424912e4e4dd"
+metafile = true
+
+[[files]]
+file = "modlari-ekle.bat"
+hash = "c1b5a9735d7c7b18cb92456fd681e0da961f902b8d9241265e998afe8ee58706"
+
+[[files]]
+file = "resourcepacks/Brewing Guide 1.21.1 to 1.21.4.zip"
+hash = "1d60ee8ce9f55097d724574baf3b54735039a79f3c0e7fd5145eb895b4aa69e5"
+
+[[files]]
+file = "resourcepacks/Clean-Rain.zip"
+hash = "8709bf1c2386b36f875f65b1d8d5d4aec05e0168430b6a2bdb95e755416948cf"
+
+[[files]]
+file = "resourcepacks/Default-Dark-Mode-26.3-2026.9.0.zip"
+hash = "3a41d2ec737c6a284089a8d2f41c225b4cd954f5e62363e9d927a6cf8c919b84"
+
+[[files]]
+file = "resourcepacks/Directional Hoppers.zip"
+hash = "7549baebbfe79f012ba755a719b7d6e16dff9f9bbcc3d5360bd6ca58e976b866"
+
+[[files]]
+file = "resourcepacks/Eating Animation v1.1.zip"
+hash = "258726be899e3fe31fe1dc9039b0ea8a55cdc595537f805924aa4c5a0d5b43d2"
+
+[[files]]
+file = "resourcepacks/Enhanced_Water_26_3.zip"
+hash = "869a6a2176ef2eeffa740992f498541864eaab37bc784b2abcc0caf60c863273"
+
+[[files]]
+file = "resourcepacks/Invisible-Item-Frames-V6.zip"
+hash = "af99b99ae7bc58f310a4350770d9028f8cb8ad4f0ca7f48ea4422286cf29db69"
+
+[[files]]
+file = "resourcepacks/Low Shield.zip"
+hash = "0525e63c4809950ecf62999c5c93363078deccbc4c216ac7a4a0e44a9948d6ff"
+
+[[files]]
+file = "resourcepacks/LowOnFire v26.2§8.zip"
+hash = "25fc89fedc6d47fe2480a60910c65c8fd8b50121aaab919933e47cc6ba730a67"
+
+[[files]]
+file = "resourcepacks/NewGlowingOres-§6[Border]§r.zip"
+hash = "623ef37ea6821f3d02e68631fcca20ac18fe95647af580a279604a9314203f0b"
